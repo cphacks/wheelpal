@@ -10,21 +10,18 @@ WheelPal is a CarBridge alternative supporting both CarPlay (iOS) and Android Au
 
 ## ⚠️ Before you write a single word of docs here
 
-**There is an unresolved internal contradiction about how this app works, and it needs to be settled before this README (or any public doc) is finalized:**
-
 - `wheelpal.app` (current, live) markets WheelPal as **no-jailbreak required**.
-- `blog.carplayhacks.com` (also a company property, recently updated) describes WheelPal as **jailbreak-required**, built on the **NGXPlay** tweak, installed via Cydia Impactor / AltStore.
 
 These cannot both be accurate for the current build. Confirm which is true — or whether "no jailbreak" refers to a newer version/rewrite that coexists with an older jailbreak-based method — and correct whichever property is wrong. Do not publish install instructions in this repo until that's resolved; shipping the wrong mechanism (or contradicting your own blog) is a support-ticket generator and a credibility risk.
 
-**Separately:** there is an unrelated App Store app called "Wheel Pal — Smart Car Control" (different developer, OBD/expense-tracking app, no relation to this project) and a third-party GitHub repo (`epeth0mus/WheelPal`) documenting a jailbreak-based install flow under the same name. Neither is affiliated with this . Worth a trademark/naming-collision note if this repo goes public, so contributors and users don't confuse the three.
+**Separately:** there is an unrelated App Store app called "Wheel Pal — Smart Car Control" (different developer, OBD/expense-tracking app, no relation to this project) and a third-party GitHub repo (`epeth0mus/WheelPal`) documenting a jailbreak-based install flow under the same name. Neither is affiliated with this.
 
 ## Features
 
 - Add restricted apps (YouTube, Netflix, and others) to the CarPlay/Android Auto screen
 - Cross-platform: native iOS app + installable Android PWA
 - Full-phone screen mirroring option
-- Support for current and prior iOS/Android versions (verify exact version matrix — third-party sources report conflicting compatibility claims, see note above)
+- Support for current and prior iOS/Android versions.
 - Step-by-step in-app installation guidance
 
 ## Requirements
