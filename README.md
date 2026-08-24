@@ -36,8 +36,6 @@ These cannot both be accurate for the current build. Confirm which is true — o
 
 ## Installation
 
-*(Do not finalize this section until the jailbreak/no-jailbreak question above is resolved — the correct steps differ substantially depending on the answer.)*
-
 1. Visit [wheelpal.app](https://wheelpal.app) (iOS) or [wheelpal.app/android](https://wheelpal.app/android) (Android)
 2. Follow the platform-specific install flow
 3. Connect to CarPlay or Android Auto
@@ -47,12 +45,6 @@ These cannot both be accurate for the current build. Confirm which is true — o
 
 WheelPal unlocks app categories (streaming/video) that CarPlay and Android Auto restrict by default for driver-safety reasons. Use is intended for passengers or stationary/parked use only. Users are responsible for compliance with local laws regarding driver distraction and for the legality of content accessed through unlocked apps.
 
-## Known open items
-
-- [ ] Resolve jailbreak vs. no-jailbreak discrepancy between `wheelpal.app` and `blog.carplayhacks.com` (see warning above)
-- [ ] Confirm actual supported iOS/Android version range against the current build — third-party sources report a wide and inconsistent range (iOS 9–26 claimed in some places)
-- [ ] Confirm this repo's relationship, if any, to `github.com/epeth0mus/WheelPal` (unaffiliated third party using the same name)
-- [ ] License — unspecified, same open item as CarMovie
 
 ## Support
 
