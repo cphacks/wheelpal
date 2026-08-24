@@ -8,12 +8,6 @@ WheelPal is a CarBridge alternative supporting both CarPlay (iOS) and Android Au
 
 ---
 
-## ⚠️ Before you write a single word of docs here
-
-- `wheelpal.app` (current, live) markets WheelPal as **no-jailbreak required**.
-
-These cannot both be accurate for the current build. Confirm which is true — or whether "no jailbreak" refers to a newer version/rewrite that coexists with an older jailbreak-based method — and correct whichever property is wrong. Do not publish install instructions in this repo until that's resolved; shipping the wrong mechanism (or contradicting your own blog) is a support-ticket generator and a credibility risk.
-
 **Separately:** there is an unrelated App Store app called "Wheel Pal — Smart Car Control" (different developer, OBD/expense-tracking app, no relation to this project) and a third-party GitHub repo (`epeth0mus/WheelPal`) documenting a jailbreak-based install flow under the same name. Neither is affiliated with this.
 
 ## Features
